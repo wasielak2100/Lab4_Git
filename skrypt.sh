@@ -28,4 +28,15 @@ elif [ "$1" = "--help" ] || [ "$1" = "-h" ]; then
     echo "--logs [liczba]     - tworzy podaną liczbę plików log"
     echo "--help, -h          - wyświetla pomoc"
 
+elif [ "$1" = "--init" ]; then
+
+    git clone https://github.com/wasielak2100/Lab4_Git.git
+
+    export PATH=$PATH:$(pwd)/Lab4_Git
+
+    echo "Repozytorium sklonowane."
+    echo "PATH zaktualizowany."
+
+
+
 fi
