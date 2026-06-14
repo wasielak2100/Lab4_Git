@@ -25,11 +25,11 @@ elif [ "$1" = "--help" ] || [ "$1" = "-h" ]; then
 
     echo "Dostępne opcje:"
     echo "--date, -d          - wyświetla aktualną datę"
-    echo "--logs, -l          - tworzy 100 plików log"
+    echo "--logs, -l          - tworzy pliki log"
     echo "--logs [liczba]     - tworzy podaną liczbę plików log"
     echo "--help, -h          - wyświetla pomoc"
-    echo "--init"
-    echo "--error, -e"
+    echo "--init             - klonuje repozytorium"
+    echo "--error, -e        - tworzy katalogi error"
 
 elif [ "$1" = "--init" ]; then
 
@@ -56,5 +56,9 @@ elif [ "$1" = "--error" ] || [ "$1" = "-e" ]; then
         echo "Utworzony przez: skrypt.sh" >> "error$i/error$i.txt"
         echo "Data: $(date)" >> "error$i/error$i.txt"
     done
+
+else
+
+    echo "Nieznana opcja. Użyj --help"
 
 fi
