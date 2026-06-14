@@ -20,4 +20,12 @@ elif [ "$1" = "--logs" ]; then
         echo "Data: $(date)" >> $PLIK
     done
 
+elif [ "$1" = "--help" ]; then
+
+    echo "Dostępne opcje:"
+    echo "--date         - wyświetla aktualną datę"
+    echo "--logs         - tworzy 100 plików log"
+    echo "--logs [liczba] - tworzy podaną liczbę plików log"
+    echo "--help         - wyświetla pomoc"
+
 fi
