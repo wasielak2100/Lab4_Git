@@ -1,0 +1,3 @@
+Nazwa pliku: error3.txt
+Utworzony przez: skrypt.sh
+Data: Sun Jun 14 13:09:04     2026
