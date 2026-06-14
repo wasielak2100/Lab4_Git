@@ -1,9 +1,9 @@
 #!/bin/bash
 
-if [ "$1" = "--date" ]; then
+if [ "$1" = "--date" ] || [ "$1" = "-d" ]; then
     date
 
-elif [ "$1" = "--logs" ]; then
+elif [ "$1" = "--logs" ] || [ "$1" = "-l" ]; then
 
     LICZBA=100
 
@@ -20,12 +20,12 @@ elif [ "$1" = "--logs" ]; then
         echo "Data: $(date)" >> $PLIK
     done
 
-elif [ "$1" = "--help" ]; then
+elif [ "$1" = "--help" ] || [ "$1" = "-h" ]; then
 
-    echo "Dostępne opcje:"
-    echo "--date         - wyświetla aktualną datę"
-    echo "--logs         - tworzy 100 plików log"
-    echo "--logs [liczba] - tworzy podaną liczbę plików log"
-    echo "--help         - wyświetla pomoc"
+   echo "Dostępne opcje:"
+    echo "--date, -d          - wyświetla aktualną datę"
+    echo "--logs, -l          - tworzy 100 plików log"
+    echo "--logs [liczba]     - tworzy podaną liczbę plików log"
+    echo "--help, -h          - wyświetla pomoc"
 
 fi
